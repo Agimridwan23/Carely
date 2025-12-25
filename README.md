@@ -1,2 +1,2 @@
 # Akses Website
-carely.ct.ws
+https://carely.ct.ws/carely.ct.ws
